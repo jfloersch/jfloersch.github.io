@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Page not found · Jared Floersch</title>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    // Old app links used mixed case (e.g. /Scrolless, /OpenBookshelf/).
+    // GitHub Pages paths are case-sensitive, so send those to the lowercase page.
+    (function () {
+      var p = location.pathname;
+      var lower = p.toLowerCase();
+      if (lower !== p) {
+        location.replace(lower + location.search + location.hash);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <main style="max-width:640px;margin:15vh auto;padding:0 24px;text-align:center">
+    <h1>Page not found</h1>
+    <p>That page doesn't exist. <a href="/">Go to the home page</a>.</p>
+  </main>
+</body>
+</html>
