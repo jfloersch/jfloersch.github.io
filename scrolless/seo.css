@@ -158,6 +158,25 @@ h1 {
   margin-top: 8px;
 }
 
+.article h3 {
+  margin: 30px 0 8px;
+  font-size: 21px;
+  line-height: 1.25;
+}
+
+.article .note {
+  margin-top: 0;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--line);
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.article strong,
+.article em {
+  color: var(--ink);
+}
+
 .callout {
   margin: 32px 0;
   padding: 24px;
