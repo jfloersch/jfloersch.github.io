@@ -3,13 +3,39 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="apple-itunes-app" content="app-id=6844253657">
   <title>Tabstash — Save Tabs and Chord Sheets from Any Website</title>
-  <meta name="description" content="Tabstash saves guitar tabs, chord sheets and sheet-music PDFs from any website into one offline library, with chord shapes and autoscroll. Support and contact.">
+  <meta name="description" content="Tabstash saves guitar tabs, chord sheets and sheet-music PDFs from any website into one offline library, with chord shapes and autoscroll. Free on the App Store for iPhone and iPad.">
+  <link rel="canonical" href="https://floersch.dev/tabstash/">
   <meta property="og:title" content="Tabstash — Save Tabs and Chord Sheets from Any Website">
   <meta property="og:description" content="Save tabs, chord sheets and PDFs from any website, then play them offline with chord shapes and autoscroll.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://floersch.dev/tabstash/">
   <meta property="og:image" content="https://floersch.dev/tabstash/app-icon.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Tabstash",
+    "operatingSystem": "iOS, iPadOS",
+    "applicationCategory": "MusicApplication",
+    "description": "Saves guitar tabs, chord sheets and sheet-music PDFs from any website into one offline library, with chord shapes and autoscroll.",
+    "url": "https://floersch.dev/tabstash/",
+    "downloadUrl": "https://apps.apple.com/us/app/tabstash-tab-chords-saver/id6844253657",
+    "author": {
+      "@type": "Person",
+      "name": "Jared Floersch",
+      "url": "https://floersch.dev"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Free with up to 15 songs and one playlist. Tabstash Unlimited is an optional one-time purchase, not a subscription."
+    }
+  }
+  </script>
 
   <link rel="icon" type="image/png" href="app-icon.png">
   <link rel="apple-touch-icon" href="app-icon.png">
@@ -86,12 +112,23 @@
       color: var(--cream);
     }
 
-    .hero .availability {
+    .hero .store-link {
       display: inline-block;
       margin-top: 28px;
-      padding: 8px 18px;
+      padding: 12px 26px;
       border-radius: 999px;
-      border: 1px solid rgba(242,163,58,0.6);
+      background: var(--ribbon);
+      color: var(--dark-bg);
+      font-size: 17px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .hero .store-link:hover { background: #F7B55C; }
+
+    .hero .availability {
+      display: block;
+      margin-top: 14px;
       color: var(--ribbon);
       font-size: 14px;
       font-weight: 600;
@@ -182,7 +219,8 @@
     <img src="app-icon.png" alt="Tabstash app icon">
     <h1>Tabstash</h1>
     <p class="tagline">Save guitar tabs, chord sheets and sheet-music PDFs from any website, then play them offline.</p>
-    <span class="availability">Coming soon to the App Store · iPhone and iPad</span>
+    <a class="store-link" href="https://apps.apple.com/app/id6844253657?ct=site&amp;mt=8">Download on the App Store</a>
+    <span class="availability">Free · iPhone and iPad</span>
   </section>
 
   <main>
@@ -215,6 +253,7 @@
       The free version keeps up to 15 songs and one playlist, and every feature is included, autoscroll and chord shapes too.
       Tabstash Unlimited is a one-time purchase that unlocks unlimited songs and playlists. There's no subscription, and no ads.
     </p>
+    <p><a href="https://apps.apple.com/app/id6844253657?ct=site&amp;mt=8">Get Tabstash on the App Store</a></p>
 
     <h2 id="support">Support</h2>
     <div class="support-box">
